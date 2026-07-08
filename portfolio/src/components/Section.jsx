@@ -5,14 +5,14 @@ export default function Section({ id, eyebrow, title, children, className = "" }
     <section id={id} className={`relative py-24 px-6 ${className}`}>
       <div className="max-w-5xl mx-auto">
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
+          initial={{ opacity: 0, y: 28, scale: 0.97 }}
+          whileInView={{ opacity: 1, y: 0, scale: 1 }}
           viewport={{ once: true, margin: "-80px" }}
-          transition={{ duration: 0.6 }}
+          transition={{ duration: 0.6, ease: "easeOut" }}
           className="mb-14 text-center"
         >
           {eyebrow && (
-            <span className="text-xs uppercase tracking-[0.2em] text-purple-400 font-medium">
+            <span className="text-xs uppercase tracking-[0.2em] text-lime-400 font-medium">
               {eyebrow}
             </span>
           )}

@@ -21,21 +21,26 @@ export default function About() {
         </motion.p>
 
         <motion.div
-          initial={{ opacity: 0, x: 20 }}
-          whileInView={{ opacity: 1, x: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
+          variants={{ hidden: {}, show: { transition: { staggerChildren: 0.12 } } }}
+          initial="hidden"
+          whileInView="show"
+          viewport={{ once: true, margin: "-80px" }}
           className="md:col-span-2 space-y-4"
         >
           {education.map((e) => (
-            <div key={e.degree} className="glass rounded-2xl p-5 hover:border-purple-400/40 transition-colors">
+            <motion.div
+              key={e.degree}
+              variants={{ hidden: { opacity: 0, y: 24 }, show: { opacity: 1, y: 0, transition: { duration: 0.5, ease: "easeOut" } } }}
+              whileHover={{ y: -4 }}
+              className="glass rounded-2xl p-5 hover:border-lime-400/40 transition-colors"
+            >
               <div className="flex justify-between items-start gap-2">
                 <h3 className="text-white font-medium">{e.degree}</h3>
-                <span className="text-xs text-purple-400 whitespace-nowrap">{e.period}</span>
+                <span className="text-xs text-lime-400 whitespace-nowrap">{e.period}</span>
               </div>
               <p className="text-sm text-neutral-400 mt-1">{e.school}</p>
               <p className="text-xs text-neutral-500 mt-1">GPA: {e.gpa}</p>
-            </div>
+            </motion.div>
           ))}
         </motion.div>
       </div>

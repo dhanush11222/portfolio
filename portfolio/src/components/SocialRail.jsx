@@ -9,14 +9,14 @@ export default function SocialRail() {
         target="_blank"
         rel="noreferrer"
         aria-label="LinkedIn"
-        className="text-neutral-400 hover:text-purple-400 hover:-translate-y-1 transition-all"
+        className="text-neutral-400 hover:text-lime-400 hover:-translate-y-1 transition-all"
       >
         <FiLinkedin size={18} />
       </a>
       <a
         href={`mailto:${profile.email}`}
         aria-label="Email"
-        className="text-neutral-400 hover:text-purple-400 hover:-translate-y-1 transition-all"
+        className="text-neutral-400 hover:text-lime-400 hover:-translate-y-1 transition-all"
       >
         <FiMail size={18} />
       </a>

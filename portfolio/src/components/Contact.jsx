@@ -5,15 +5,15 @@ import { FiMail, FiPhone, FiMapPin, FiLinkedin } from "react-icons/fi";
 export default function Contact() {
   return (
     <section id="contact" className="relative py-24 px-6">
-      <div className="absolute inset-0 -z-10 bg-gradient-to-t from-purple-600/10 to-transparent" />
+      <div className="absolute inset-0 -z-10 bg-lime-400/5" />
       <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        transition={{ duration: 0.6 }}
+        initial={{ opacity: 0, scale: 0.95, y: 20 }}
+        whileInView={{ opacity: 1, scale: 1, y: 0 }}
+        viewport={{ once: true, margin: "-80px" }}
+        transition={{ duration: 0.6, ease: "easeOut" }}
         className="max-w-3xl mx-auto text-center glass rounded-3xl p-12"
       >
-        <span className="text-xs uppercase tracking-[0.2em] text-purple-400 font-medium">
+        <span className="text-xs uppercase tracking-[0.2em] text-lime-400 font-medium">
           Get In Touch
         </span>
         <h2 className="font-display text-3xl md:text-4xl font-semibold text-white mt-3">
@@ -26,7 +26,7 @@ export default function Contact() {
         <div className="flex flex-wrap justify-center gap-4 mt-8">
           <a
             href={`mailto:${profile.email}`}
-            className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-purple-500 to-cyan-400 text-black font-medium px-6 py-3 hover:opacity-90 transition-opacity glow"
+            className="inline-flex items-center gap-2 rounded-full bg-lime-400 text-black font-medium px-6 py-3 hover:opacity-90 transition-opacity glow"
           >
             <FiMail /> {profile.email}
           </a>

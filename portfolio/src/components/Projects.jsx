@@ -6,18 +6,21 @@ import { FiSmartphone } from "react-icons/fi";
 export default function Projects() {
   return (
     <Section id="projects" eyebrow="Work" title="Featured Projects">
-      <div className="grid md:grid-cols-3 gap-6">
-        {projects.map((p, i) => (
+      <motion.div
+        variants={{ hidden: {}, show: { transition: { staggerChildren: 0.12 } } }}
+        initial="hidden"
+        whileInView="show"
+        viewport={{ once: true, margin: "-80px" }}
+        className="grid md:grid-cols-3 gap-6"
+      >
+        {projects.map((p) => (
           <motion.div
             key={p.title}
-            initial={{ opacity: 0, y: 24 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: i * 0.1 }}
+            variants={{ hidden: { opacity: 0, y: 24 }, show: { opacity: 1, y: 0, transition: { duration: 0.5, ease: "easeOut" } } }}
             whileHover={{ y: -6 }}
-            className="glass rounded-2xl p-6 flex flex-col hover:border-purple-400/40 hover:glow transition-all"
+            className="glass rounded-2xl p-6 flex flex-col hover:border-lime-400/40 hover:glow transition-all"
           >
-            <div className="h-11 w-11 rounded-xl bg-gradient-to-br from-purple-500/20 to-cyan-400/20 flex items-center justify-center text-purple-300 text-xl mb-4">
+            <div className="h-11 w-11 rounded-xl bg-lime-400/10 flex items-center justify-center text-lime-400 text-xl mb-4">
               <FiSmartphone />
             </div>
             <h3 className="font-display text-white font-medium text-lg">{p.title}</h3>
@@ -36,7 +39,7 @@ export default function Projects() {
             </div>
           </motion.div>
         ))}
-      </div>
+      </motion.div>
     </Section>
   );
 }

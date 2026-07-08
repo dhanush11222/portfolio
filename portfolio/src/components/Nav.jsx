@@ -28,7 +28,7 @@ export default function Nav() {
     >
       <nav className="max-w-6xl mx-auto px-6 flex items-center justify-between">
         <a href="#top" className="font-display font-semibold text-lg tracking-tight text-white">
-          Dhana<span className="text-purple-400">.</span>
+          Dhana<span className="text-lime-400">.</span>
         </a>
 
         <ul className="hidden md:flex items-center gap-8 text-sm text-neutral-300">
@@ -47,13 +47,13 @@ export default function Nav() {
             target="_blank"
             rel="noreferrer"
             aria-label="LinkedIn"
-            className="h-9 w-9 flex items-center justify-center rounded-full bg-white/5 border border-white/10 text-neutral-300 hover:text-white hover:border-purple-400/50 transition-all"
+            className="h-9 w-9 flex items-center justify-center rounded-full bg-white/5 border border-white/10 text-neutral-300 hover:text-white hover:border-lime-400/50 transition-all"
           >
             <FiLinkedin size={16} />
           </a>
           <a
             href="#contact"
-            className="inline-flex items-center rounded-full bg-white/5 border border-white/10 px-4 py-2 text-sm text-white hover:bg-white/10 hover:border-purple-400/50 transition-all"
+            className="inline-flex items-center rounded-full bg-white/5 border border-white/10 px-4 py-2 text-sm text-white hover:bg-white/10 hover:border-lime-400/50 transition-all"
           >
             Let's talk
           </a>
